@@ -1,0 +1,11 @@
+Nome,Posizione,Squadra,Gol,Assist,Partite,PassaggiPrecisi,TiriInPorta,Anni
+Lautaro Martinez,Attaccante,Inter,23,7,34,82,45,26
+Dusan Vlahovic,Attaccante,Juventus,16,4,32,76,38,24
+Victor Osimhen,Attaccante,Napoli,15,3,28,71,35,25
+Paulo Dybala,Attaccante,Roma,13,9,30,84,32,30
+Olivier Giroud,Attaccante,Milan,14,5,33,79,36,37
+Lorenzo Insigne,Attaccante,Toronto,12,8,31,85,30,32
+Ciro Immobile,Attaccante,Lazio,11,6,29,77,33,34
+Marko Arnautovic,Attaccante,Bologna,10,3,27,73,28,35
+Andrea Pinamonti,Attaccante,Sassuolo,9,4,32,75,27,24
+Milan Djuric,Attaccante,Monza,8,2,26,68,24,33
